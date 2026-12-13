@@ -1,0 +1,19 @@
+====================================================
+L1 SERVICE DESK - WORKSTATION DIAGNOSTIC REPORT
+====================================================
+Timestamp       : 2026-12-13 21:26:00
+Hostname        : WORKSTATION-SYD-01
+OS Version      : Darwin 27.0.0
+
+[RESOURCE UTILIZATION]
+CPU Usage       : 3.9%
+Memory (RAM)    : 15.91 GB / 32.0 GB (51.7%)
+Main Disk (/)   : 3.1% used (403.38 GB free) -> OK
+
+[NETWORK & CONNECTIVITY]
+External Ping   : ONLINE (Reachable)
+DNS Resolution  : OK (qantas.com -> 23.33.238.105)
+
+[L1 TRIAGE NOTES]
+- Attach this log to ServiceNow/Jira before escalating to L2.
+====================================================

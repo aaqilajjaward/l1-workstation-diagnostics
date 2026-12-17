@@ -15,7 +15,7 @@ In high-volume enterprise environments, Level 1 analysts frequently handle repet
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/aaqilajjaward/l1-workstation-diagnostics.git
    cd l1-workstation-diagnostics
    ```
 
